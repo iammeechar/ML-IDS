@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.ipynb_checkpoints
+data/*
+!data/.gitkeep
+reports/figures/*
+reports/metrics/*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
