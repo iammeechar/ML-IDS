@@ -19,24 +19,6 @@ This repository contains the project from the master’s thesis **“Investigati
 
 > Minority classes (e.g., Backdoors, Worms) remain challenging due to dataset imbalance.
 
-## Repository structure
-.
-├─ data/
-├─ notebooks/
-├─ src/
-│  ├─ preprocess.py
-│  ├─ features.py
-│  ├─ train_rf.py
-│  ├─ train_mlp.py
-│  ├─ train_xgb.py
-│  ├─ train_ensemble.py
-│  ├─ evaluate.py
-│  └─ explainability.py
-├─ reports/
-│  ├─ figures/
-│  └─ metrics/
-├─ requirements.txt
-└─ README.md
 
 ## Getting started
 1. python -m venv .venv
